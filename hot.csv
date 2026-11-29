@@ -1,6 +1,6 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-DCN  YCIN,RAAF Base Curtin,42.0,METAR YCIN 2Z
-GET  YGEL,Geraldton Airport,42.0,METAR YGEL 2Z
-KNX  YPKU,East Kimberley Regional (Kununurra) Airport,41.0,METAR YPKU 2Z
-PHE  YPPD,Port Hedland International Airport,40.0,METAR YPPD 2Z
-ZNE  YNWN,Newman Airport,38.0,METAR YNWN 2Z
+MTR  SKMR,Los Garzones Airport,37.0,METAR SKMR 2Z
+CUC  SKCC,Camilo Daza International Airport,37.0,METAR SKCC 2Z
+VUP  SKVP,Alfonso López Pumarejo Airport,37.0,METAR SKVP 2Z
+SDE  SANE,Vicecomodoro Angel D. La Paz Aragonés Airport,37.0,METAR SANE 2Z
+BHI  SAZB,Comandante Espora Airport,37.0,METAR SAZ
