@@ -1,46 +1,46 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-PHE  YPPD,Port Hedland International Airport,39.0,METAR YPPD 3Z
-ZNE  YNWN,Newman Airport,39.0,METAR YNWN 3Z
-KTA  YPKA,Karratha Airport,37.0,METAR YPKA 3Z
-YPEA,RAAF Base Pearce,35.0,METAR YPEA 3Z
-KTR  YPTN,Tindal Airport,35.0,SPECI YPTN 3Z
-LAO  RPLI,Laoag International Airport,34.0,METAR RPLI 3Z
-PER  YPPH,Perth International Airport,34.0,METAR YPPH 3Z
-ISA  YBMA,Mount Isa Airport,34.0,METAR YBMA 3Z
-AMQ  WAPP,Pattimura International Airport,34.0,METAR WAPP 3Z
-SGN  VVTS,Tan Son Nhat International Airport,34.0,METAR VVTS 3Z
-EPR  YESP,Esperance Airport,34.0,METAR YESP 3Z
-TWU  WBKW,Tawau Airport,33.0,METAR WBKW 3Z
-SBW  WBGS,Sibu Airport,33.0,METAR WBGS 3Z
-BTU  WBGB,Bintulu Airport,33.0,METAR WBGB 3Z
-PPS  RPVP,Puerto Princesa International Airport / PAF Antonio Bautista Air Base,33.0,METAR RPVP 3Z
-GES  RPMR,General Santos International Airport,33.0,METAR RPMR 3Z
-PKZ  VLPS,Pakse International Airport,33.0,METAR VLPS 3Z
-BKI  WBKK,Kota Kinabalu International Airport,33.0,METAR WBKK 3Z
-KGI  YPKG,Kalgoorlie Boulder Airport,33.0,METAR YPKG 3Z
-WAQQ,,33.0,METAR WAQQ 3Z
-DJJ  WAJJ,Dortheys Hiyo Eluay International Airport,33.0,METAR WAJJ 3Z
-KOS  VDSV,Sihanoukville International Airport,33.0,METAR VDSV 3Z
-JAD  YPJT,Perth Jandakot Airport,33.0,METAR YPJT 3Z
-BDJ  WAOO,Syamsudin Noor International Airport,33.0,METAR WAOO 3Z
-PNK  WIOO,Supadio Airport,33.0,METAR WIOO 3Z
-UTP  VTBU,U-Tapao International Airport,33.0,METAR VTBU 3Z
-SUB  WARR,Juanda International Airport,33.0,METAR WARR 3Z
-DPS  WADD,Denpasar I Gusti Ngurah Rai International Airport,33.0,METAR WADD 3Z
-IPH  WMKI,Sultan Azlan Shah Airport,32.0,METAR WMKI 3Z
-AOR  WMKA,Sultan Abdul Halim Airport,32.0,METAR WMKA 3Z
-LBU  WBKL,Labuan Airport,32.0,METAR WBKL 3Z
-MYY  WBGR,Miri Airport,32.0,METAR WBGR 3Z
-SYX  ZJSY,Sanya Phoenix International Airport,32.0,METAR Z
+DCN  YCIN,RAAF Base Curtin,34.0,METAR YCIN 0Z
+BME  YBRM,Broome International Airport,33.0,METAR YBRM 0Z
+LEA  YPLM,Learmonth Airport,33.0,METAR YPLM 0Z
+TSV  YBTL,Townsville Airport / RAAF Base Townsville,33.0,METAR YBTL 0Z
+DRW  YPDN,Darwin International Airport / RAAF Darwin,33.0,METAR YPDN 0Z
+ISA  YBMA,Mount Isa Airport,33.0,METAR YBMA 0Z
+KGI  YPKG,Kalgoorlie Boulder Airport,33.0,METAR YPKG 0Z
+HID  YHID,Horn Island Airport,32.0,METAR YHID 0Z
+AMQ  WAPP,Pattimura International Airport,32.0,METAR WAPP 0Z
 ZAM  RPMZ,Zamboanga International Airport,32.0,METAR RPMZ
-CEB  RPVM,Mactan Cebu International Airport,32.0,METAR RPVM 3Z
-DVO  RPMD,Francisco Bangoy International Airport,32.0,METAR RPMD 3Z
-TDX  VTBO,Trat Airport,32.0,METAR VTBO 3Z
-IXM  VOMD,Madurai Airport,32.0,METAR VOMD 3Z
-CNN  VOKN,Kannur International Airport,32.0,METAR VOKN 3Z
-GOX  VOGA,Manohar International Airport,32.0,METAR VOGA 3Z
-GAN  VRMG,Gan International Airport,32.0,METAR VRMG 3Z
-MLE  VRMM,Malé International Airport,32.0,METAR VRMM 3Z
-BWN  WBSB,Brunei International Airport,32.0,METAR WBSB 3Z
-KOE  WATT,El Tari Airport,32.0,METAR WATT 3Z
-ROK  YBRK,Rockhampton Airport,32.0,METAR YBRK 3Z
+THE  SBTE,Senador Petrônio Portela Airport,32.0,METAR SBTE 0Z
+KTR  YPTN,Tindal Airport,32.0,SPECI YPTN 0Z
+MHCH,,31.0,METAR MHCH 0Z
+PPG  NSTU,Pago Pago International Airport,31.0,METAR NSTU 0Z
+YAP  PTYA,Yap International Airport,31.0,METAR PTYA 0Z
+SMR  SKSM,Simón Bolívar International Airport,31.0,METAR SKSM 0Z
+VUP  SKVP,Alfonso López Pumarejo Airport,31.0,METAR SKVP 0Z
+NVA  SKNV,Benito Salas Airport,31.0,METAR SKNV 0Z
+LAO  RPLI,Laoag International Airport,31.0,METAR RPLI 0Z
+GES  RPMR,General Santos International Airport,31.0,METAR RPMR 0Z
+MHX  NCMH,Manihiki Island Airport,31.0,METAR NCMH 0Z
+UPG  WAAA,Hasanuddin International Airport,31.0,METAR WAAA 0Z
+BIK  WABB,Frans Kaisiepo Airport,31.0,METAR WABB 0Z
+HLP  WIHH,Halim Perdanakusuma International Airport,31.0,METAR WIHH 0Z
+DPS  WADD,Denpasar I Gusti Ngurah Rai International Airport,31.0,METAR WADD 0Z
+SUB  WARR,Juanda International Airport,31.0,METAR WARR 0Z
+LBS  NFNL,Labasa Airport,31.0,METAR NFNL 0Z
+PPS  RPVP,Puerto Princesa International Airport / PAF Antonio Bautista Air Base,31.0,METAR RPVP 0Z
+CEB  RPVM,Mactan Cebu International Airport,31.0,METAR RPVM 0Z
+CNS  YBCS,Cairns International Airport,31.0,METAR YBCS 0Z
+STM  SBSN,Santarém - Maestro Wilson Fonseca International Airport,31.0,METAR SBSN 0Z
+MGA  MNMG,Augusto C. Sandino (Managua) International Airport,31.0,METAR MNMG 0Z
+BDJ  WAOO,Syamsudin Noor International Airport,31.0,METAR WAOO 0Z
+LOP  WADL,Lombok International Airport,31.0,METAR WADL 0Z
+GOV  YPGV,Gove Airport,31.0,METAR YPGV 0Z
+CXI  PLCH,Cassidy International Airport,31.0,METAR PLCH 0Z
+APW  NSFA,Faleolo International Airport,31.0,METAR NSFA 0Z
+FUN  NGFU,Funafuti International Airport,31.0,METAR NGFU 0Z
+BKI  WBKK,Kota Kinabalu International Airport,31.0,METAR WBKK 0Z
+NAN  NFFN,Nadi International Airport,31.0,METAR NFFN 0Z
+MSSA,El Palmer Airport,30.0,METAR MSSA 3Z
+GPO  SAZG,General Pico Airport,30.0,METAR SAZ
+RHD  SANR,Termas de Río Hondo international Airport,30.0,METAR SANR 0Z
+GHU  SAAG,Gualeguaychu Airport,30.0,METAR SAAG 0Z
+MHCA,Catacamas Airport,30.0,METAR MHCA 0Z
