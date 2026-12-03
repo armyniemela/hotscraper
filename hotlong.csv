@@ -1,46 +1,46 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-KIM  FAKM,Kimberley Airport,37.0,METAR FAKM 0Z
-BFO  FVCZ,Buffalo Range Airport,36.0,METAR FVCZ
-KTA  YPKA,Karratha Airport,36.0,METAR YPKA 0Z
-PTG  FAPP,Polokwane International Airport,36.0,METAR FAPP 0Z
-MBD  FAMM,Mmabatho International Airport,36.0,METAR FAMM 0Z
-WJR  HKWJ,Wajir Airport,35.0,METAR HKWJ 0Z
-PKZ  VLPS,Pakse International Airport,35.0,METAR VLPS 0Z
-PHE  YPPD,Port Hedland International Airport,35.0,METAR YPPD 0Z
-AYQ  YAYE,Ayers Rock Connellan Airport,35.0,METAR YAYE 0Z
-VJB  FQXA,Xai-Xai Chongoene Airport,35.0,METAR FQXA 0Z
-ZVK  VLSK,Savannakhet Airport,35.0,METAR VLSK 0Z
-KNX  YPKU,East Kimberley Regional (Kununurra) Airport,35.0,METAR YPKU 0Z
-MUB  FBMN,Maun Airport,35.0,METAR FBMN 0Z
-UTN  FAUP,Pierre Van Ryneveld Airport,35.0,METAR FAUP 0Z
-SHW  OESH,Sharurah Domestic Airport,35.0,METAR OESH 0Z
-HTMG,Morogoro Airport,34.0,METAR HTMG 0Z
-DIE  FMNA,Arrachart Airport,34.0,METAR FMNA 0Z
-DAR  HTDA,Julius Nyerere International Airport,34.0,METAR HTDA 0Z
-FBPM,,34.0,METAR FBPM 0Z
-DCN  YCIN,RAAF Base Curtin,34.0,METAR YCIN 0Z
-NIM  DRRN,Diori Hamani International Airport,34.0,METAR DRRN 0Z
-GOX  VOGA,Manohar International Airport,34.0,METAR VOGA 0Z
-MPM  FQMA,Maputo Airport,34.0,METAR FQMA 0Z
-KMP  FYKT,Keetmanshoop Airport,34.0,METAR FYKT 0Z
-BFN  FABL,Bram Fischer International Airport,34.0,METAR FABL 0Z
-TKG  WILL,Radin Inten II International Airport,34.0,METAR WILL 0Z
-TDX  VTBO,Trat Airport,34.0,METAR VTBO 0Z
-BKK  VTBS,Suvarnabhumi Airport,34.0,METAR VTBS 0Z
-GOI  VOGO,Dabolim Airport,33.0,METAR VOGO 0Z
-MBA  HKMO,Moi International Airport,33.0,METAR HKMO 0Z
-ZNZ  HTZA,Abeid Amani Karume International Airport,33.0,METAR HTZ
-TML  DGLE,Tamale Airport,33.0,METAR DGLE 0Z
-TRV  VOTV,Thiruvananthapuram International Airport,33.0,METAR VOTV 0Z
-VOSR,,33.0,METAR VOSR 0Z
-UEL  FQQL,Quelimane Airport,33.0,METAR FQQL 0Z
-WDH  FYWH,Hosea Kutako International Airport,33.0,METAR FYWH 0Z
-UBP  VTUU,Ubon Ratchathani Airport,33.0,METAR VTUU 0Z
-BFV  VTUO,Buri Ram Airport,33.0,METAR VTUO 0Z
-SNO  VTUI,Sakon Nakhon Airport,33.0,METAR VTUI 0Z
-UMR  YPWR,Woomera Airfield,33.0,METAR YPWR 0Z
-UTP  VTBU,U-Tapao International Airport,33.0,METAR VTBU 0Z
-SSE  VASL,Solapur Airport,33.0,METAR VASL 0Z
-BOM  VABB,Chhatrapati Shivaji International Airport,33.0,METAR VABB 0Z
-EAM  OENG,Najran Domestic Airport,33.0,METAR OENG 0Z
-LUN  FLLS,Kenneth Kaunda International Airport,32.0,METAR FLLS 0Z
+UTN  FAUP,Pierre Van Ryneveld Airport,37.0,METAR FAUP 0Z
+LUN  FLLS,Kenneth Kaunda International Airport,37.0,METAR FLLS 0Z
+OND  FYOA,Ondangwa Airport,37.0,METAR FYOA 0Z
+KMP  FYKT,Keetmanshoop Airport,37.0,METAR FYKT 0Z
+VPE  FNGI,Ngjiva Pereira Airport,37.0,METAR FNGI 0Z
+TML  DGLE,Tamale Airport,37.0,METAR DGLE 0Z
+ZNE  YNWN,Newman Airport,36.0,METAR YNWN 0Z
+NIM  DRRN,Diori Hamani International Airport,36.0,METAR DRRN 0Z
+AEH  FTTC,Abeche Airport,36.0,METAR FTTC 0Z
+LRL  DXNG,Niamtougou International Airport,35.0,METAR DXNG 0Z
+NDJ  FTTJ,N'Djamena International Airport,35.0,METAR FTTJ 0Z
+BYK  DIBK,Bouaké Airport,35.0,METAR DIBK 0Z
+PTG  FAPP,Polokwane International Airport,34.0,METAR FAPP 0Z
+SHW  OESH,Sharurah Domestic Airport,34.0,METAR OESH 0Z
+DOD  HTDO,Dodoma Airport,34.0,METAR HTDO 0Z
+GFY  FYGF,Grootfontein Airport,34.0,METAR FYGF 0Z
+DLA  FKKD,Douala International Airport,34.0,METAR FKKD 0Z
+BOY  DFOO,Bobo Dioulasso Airport,34.0,METAR DFOO 0Z
+MQQ  FTTD,Moundou Airport,34.0,METAR FTTD 0Z
+ASK  DIYO,Yamoussoukro Airport,34.0,METAR DIYO 0Z
+TUD  GOTT,Tambacounda Airport,34.0,METAR GOTT 0Z
+FVJN,,33.0,METAR FVJN 0Z
+APL  FQNP,Nampula Airport,33.0,METAR FQNP 0Z
+NBJ  FNBJ,Dr. Antonio Agostinho Neto International Airport,33.0,METAR FNBJ 0Z
+AUC  SKUC,Santiago Perez Airport,33.0,METAR SKUC 0Z
+MCP  SBMQ,Macapá - Alberto Alcolumbre International Airport,33.0,METAR SBMQ 0Z
+PNZ  SBPL,Senador Nilo Coelho Airport,33.0,METAR SBPL 0Z
+HTMG,Morogoro Airport,33.0,METAR HTMG 0Z
+MPA  FYKM,Katima Mulilo Airport,33.0,METAR FYKM 0Z
+JRO  HTKJ,Kilimanjaro International Airport,33.0,METAR HTKJ 0Z
+NTY  FAPN,Pilanesberg International Airport,33.0,METAR FAPN 0Z
+HAH  FMCH,Prince Said Ibrahim International Airport,33.0,METAR FMCH 0Z
+GOU  FKKR,Garoua International Airport,33.0,METAR FKKR 0Z
+OLL  FCOD,Oyo Ollombo Airport,33.0,METAR FCOD 0Z
+LFW  DXXX,Lomé–Tokoin International Airport,33.0,METAR DXXX 0Z
+THZ  DRRT,Tahoua Airport,33.0,METAR DRRT 0Z
+MOC  SBMK,Mário Ribeiro Airport,33.0,METAR SBMK 0Z
+ITB  SBIH,Itaituba Airport,33.0,METAR SBIH 0Z
+MVF  SBMS,Dix-Sept Rosado Airport,33.0,METAR SBMS 0Z
+GAKD,,33.0,METAR GAKD 0Z
+DSS  GOBD,Blaise Diagne International Airport,33.0,METAR GOBD 0Z
+ROB  GLRB,Roberts International Airport,33.0,METAR GLRB 0Z
+KIS  HKKI,Kisumu Airport,32.0,METAR HKKI 0Z
+AYQ  YAYE,Ayers Rock Connellan Airport,32.0,METAR YAYE 0Z
+BKK  VTBS,Suvarnabhumi Airport,32.0,METAR VTBS 0Z
