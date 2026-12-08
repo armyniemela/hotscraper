@@ -1,46 +1,46 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-MHCH,,34.0,MHCH 080000Z
-YPEA,RAAF Base Pearce,34.0,METAR YPEA 0Z
-JAD  YPJT,Perth Jandakot Airport,34.0,METAR YPJT 0Z
-DPS  WADD,Denpasar I Gusti Ngurah Rai International Airport,33.0,METAR WADD 0Z
-KOE  WATT,El Tari Airport,33.0,METAR WATT 0Z
-AYQ  YAYE,Ayers Rock Connellan Airport,33.0,METAR YAYE 0Z
-ASP  YBAS,Alice Springs Airport,33.0,METAR YBAS 0Z
-BME  YBRM,Broome International Airport,33.0,METAR YBRM 0Z
-GOV  YPGV,Gove Airport,33.0,METAR YPGV 0Z
-KTR  YPTN,Tindal Airport,33.0,METAR YPTN 0Z
-PER  YPPH,Perth International Airport,33.0,METAR YPPH 0Z
-HID  YHID,Horn Island Airport,33.0,METAR YHID 0Z
-SUB  WARR,Juanda International Airport,32.0,METAR WARR 0Z
-HIR  AGGH,Honiara International Airport,32.0,METAR AGGH 0Z
-AMQ  WAPP,Pattimura International Airport,32.0,METAR WAPP 0Z
-WAHS,,32.0,METAR WAHS 0Z
-DCN  YCIN,RAAF Base Curtin,32.0,METAR YCIN 0Z
-KGI  YPKG,Kalgoorlie Boulder Airport,32.0,METAR YPKG 0Z
-CNS  YBCS,Cairns International Airport,32.0,METAR YBCS 0Z
-DRW  YPDN,Darwin International Airport / RAAF Darwin,32.0,METAR YPDN 0Z
-THE  SBTE,Senador Petrônio Portela Airport,32.0,METAR SBTE 0Z
-JDO  SBJU,Orlando Bezerra de Menezes Airport,32.0,METAR SBJU 0Z
-ESG  SGME,Aeropuerto Internacional Dr. Luis Maria Argaña,31.0,METAR SGME 0Z
-KSA  PTSA,Kosrae International Airport,31.0,METAR PTSA 0Z
-PNI  PTPN,Pohnpei International Airport,31.0,METAR PTPN 0Z
-PTTP,,31.0,METAR PTTP 0Z
-GES  RPMR,General Santos International Airport,31.0,METAR RPMR 0Z
-BQB  YBLN,Busselton Margaret River Regional Airport,31.0,METAR YBLN 0Z
-UPG  WAAA,Hasanuddin International Airport,31.0,METAR WAAA 0Z
-HLP  WIHH,Halim Perdanakusuma International Airport,31.0,METAR WIHH 0Z
-WAQQ,,31.0,METAR WAQQ 0Z
-BWX  WADY,Banyuwangi Airport,31.0,METAR WADY 0Z
-TAH  NVVW,Whitegrass Airport,31.0,METAR NVVW 0Z
-VLI  NVVV,Bauerfield International Airport,31.0,METAR NVVV 0Z
-ROK  YBRK,Rockhampton Airport,31.0,METAR YBRK 0Z
-TSV  YBTL,Townsville Airport / RAAF Base Townsville,31.0,METAR YBTL 0Z
-ZAM  RPMZ,Zamboanga International Airport,31.0,METAR RPMZ
-NCNS,,31.0,METAR NCNS 0Z
-BVB  SBBV,Atlas Brasil Cantanhede Airport,31.0,METAR SBBV 0Z
-CTC  SANC,Coronel Felipe Varela International Airport,31.0,METAR SANC 0Z
-CXI  PLCH,Cassidy International Airport,31.0,METAR PLCH 0Z
-BWN  WBSB,Brunei International Airport,31.0,METAR WBSB 0Z
-FUN  NGFU,Funafuti International Airport,31.0,METAR NGFU 0Z
-TNJ  WIDN,Raja Haji Fisabilillah International Airport,31.0,METAR WIDN 0Z
-PPG  NSTU,Pago Pago International Airport,30.0,METAR NSTU 0Z
+NVA  SKNV,Benito Salas Airport,34.0,METAR SKNV 0Z
+VUP  SKVP,Alfonso López Pumarejo Airport,34.0,METAR SKVP 0Z
+ISA  YBMA,Mount Isa Airport,34.0,SPECI YBMA 0Z
+CZA  MMCT,Chichén Itzá International Airport,33.0,METAR MMCT 0Z
+MTR  SKMR,Los Garzones Airport,33.0,METAR SKMR 0Z
+PCR  SKPC,German Olano Airport,33.0,METAR SKPC 0Z
+SRD  SLRA,San Ramón Airport,33.0,METAR SLRA 0Z
+SJS  SLJE,San José De Chiquitos Airport,33.0,METAR SLJE 0Z
+MNCH,Chinandega Germán Pomares Ordóñez Airport,33.0,METAR MNCH 0Z
+PIU  SPUR,Capitán FAP Guillermo Concha Iberico International Airport,33.0,METAR SPUR 0Z
+UIB  SKUI,El Caraño Airport,33.0,METAR SKUI 0Z
+EJA  SKEJ,Yariguíes Airport,32.0,METAR SKEJ 0Z
+SNM  SLSM,San Ignacio de Moxos Airport,32.0,METAR SLSM 0Z
+SLSV,San Ignacio de Velasco Airport,32.0,METAR SLSV 0Z
+MQK  SLTI,San Matías Airport,32.0,METAR SLTI 0Z
+RBO  SLRB,Roboré Airport,32.0,METAR SLRB 0Z
+SJB  SLJO,San Joaquín Airport,32.0,SLJO 082200Z
+DAV  MPDA,Enrique Malek International Airport,32.0,METAR MPDA 0Z
+RCH  SKRH,Almirante Padilla Airport,32.0,METAR SKRH 0Z
+SJE  SKSJ,Jorge E. Gonzalez Torres Airport,32.0,METAR SKSJ 0Z
+SMR  SKSM,Simón Bolívar International Airport,32.0,METAR SKSM 0Z
+PAV  SBUF,Paulo Afonso Airport,32.0,METAR SBUF 0Z
+ZIH  MMZH,Ixtapa-Zihuatanejo International Airport,32.0,METAR MMZ
+SAL  MSLP,Monseñor Óscar Arnulfo Romero International Airport,32.0,METAR MSLP 0Z
+BVB  SBBV,Atlas Brasil Cantanhede Airport,32.0,METAR SBBV 0Z
+BUN  SKBU,Gerardo Tobar López Airport,31.0,METAR SKBU 0Z
+CZU  SKCZ,Las Brujas Airport,31.0,METAR SKCZ
+FLA  SKFL,Gustavo Artunduaga Paredes Airport,31.0,METAR SKFL 0Z
+GIR  SKGI,Santiago Vila Airport,31.0,METAR SKGI 0Z
+CRC  SKGO,Santa Ana Airport,31.0,METAR SKGO 0Z
+APO  SKLC,Antonio Roldán Betancur Airport,31.0,METAR SKLC 0Z
+RCQ  SATR,Reconquista Airport,31.0,METAR SATR 0Z
+SRB  SLSR,Santa Rosa De Yacuma Airport,31.0,METAR SLSR 0Z
+SRJ  SLSB,Capitán Av. German Quiroga G. Airport,31.0,METAR SLSB 0Z
+ASC  SLAS,Ascención de Guarayos Airport,31.0,METAR SLAS 0Z
+HIR  AGGH,Honiara International Airport,31.0,METAR AGGH 0Z
+LET  SKLT,Alfredo Vásquez Cobo International Airport,31.0,METAR SKLT 0Z
+GOOG,Linguère Airport,31.0,METAR GOOG 0Z
+SDE  SANE,Vicecomodoro Angel D. La Paz Aragonés Airport,31.0,METAR SANE 0Z
+IRJ  SANL,Capitan V A Almonacid Airport,31.0,METAR SANL 0Z
+PSZ  SLPS,Capitán Av. Salvador Ogaya G. airport,31.0,METAR SLPS 0Z
+CAM  SLCA,Camiri Airport,31.0,METAR SLCA 0Z
+GYE  SEGU,José Joaquín de Olmedo International Airport,31.0,METAR SEGU 0Z
+RPU  SBUY,Urucu Airport,31.0,METAR SBUY 0Z
+RIH  MPSM,Scarlett Martinez International Airport,31.0,METAR MPSM 0Z
