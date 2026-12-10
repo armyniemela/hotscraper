@@ -1,6 +1,6 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-SDB  FALW,Langebaanweg Airport,38.0,METAR FALW 0Z
-AYQ  YAYE,Ayers Rock Connellan Airport,37.0,METAR YAYE 0Z
-KGI  YPKG,Kalgoorlie Boulder Airport,37.0,METAR YPKG 0Z
-KNX  YPKU,East Kimberley Regional (Kununurra) Airport,37.0,METAR YPKU 0Z
-GOX  VOGA,Manohar International Airport,37.0,METAR VOGA 0Z
+ISA  YBMA,Mount Isa Airport,37.0,METAR YBMA 1Z
+ASP  YBAS,Alice Springs Airport,37.0,METAR YBAS 1Z
+KNX  YPKU,East Kimberley Regional (Kununurra) Airport,36.0,METAR YPKU 1Z
+AYQ  YAYE,Ayers Rock Connellan Airport,36.0,METAR YAYE 1Z
+DCN  YCIN,RAAF Base Curtin,35.0,METAR YCIN 1Z

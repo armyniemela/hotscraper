@@ -1,46 +1,46 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-DCN  YCIN,RAAF Base Curtin,36.0,METAR YCIN 0Z
-ZVK  VLSK,Savannakhet Airport,35.0,METAR VLSK 0Z
-LOK  HKLO,Lodwar Airport,35.0,METAR HKLO 0Z
-UTN  FAUP,Pierre Van Ryneveld Airport,35.0,METAR FAUP 0Z
-KKC  VTUK,Khon Kaen Airport,35.0,METAR VTUK 0Z
-BFV  VTUO,Buri Ram Airport,35.0,METAR VTUO 0Z
-NAK  VTUQ,Nakhon Ratchasima Airport,35.0,METAR VTUQ 0Z
-ROI  VTUV,Roi Et Airport,35.0,METAR VTUV 0Z
-VANM,,35.0,METAR VANM 0Z
-ZNE  YNWN,Newman Airport,35.0,SPECI YNWN 0Z
-TET  FQTT,Chingozi Airport,35.0,METAR FQTT 0Z
-DIE  FMNA,Arrachart Airport,34.0,METAR FMNA 0Z
-PKZ  VLPS,Pakse International Airport,34.0,METAR VLPS 0Z
-KMP  FYKT,Keetmanshoop Airport,34.0,METAR FYKT 0Z
-VOSH,,34.0,METAR VOSH 0Z
-UTH  VTUD,Udon Thani Airport,34.0,METAR VTUD 0Z
-VTE  VLVT,Wattay International Airport,34.0,METAR VLVT 0Z
-THS  VTPO,Sukhothai Airport,34.0,METAR VTPO 0Z
-PHY  VTPB,Phetchabun Airport,34.0,METAR VTPB 0Z
-SNO  VTUI,Sakon Nakhon Airport,34.0,METAR VTUI 0Z
-KOP  VTUW,Nakhon Phanom Airport,34.0,METAR VTUW 0Z
-COK  VOCI,Cochin International Airport,34.0,METAR VOCI 0Z
-IXU  VAAU,Aurangabad Airport,34.0,METAR VAAU 0Z
-DMK  VTBD,Don Mueang International Airport,34.0,METAR VTBD 0Z
-BKK  VTBS,Suvarnabhumi Airport,34.0,METAR VTBS 0Z
-KTA  YPKA,Karratha Airport,34.0,METAR YPKA 0Z
-ASP  YBAS,Alice Springs Airport,34.0,METAR YBAS 0Z
-IXE  VOML,Mangalore International Airport,34.0,METAR VOML 0Z
-BFO  FVCZ,Buffalo Range Airport,33.0,METAR FVCZ
-HAH  FMCH,Prince Said Ibrahim International Airport,33.0,METAR FMCH 0Z
-UNN  VTSR,Ranong Airport,33.0,METAR VTSR 0Z
-TST  VTST,Trang Airport,33.0,METAR VTST 0Z
-KBV  VTSG,Krabi Airport,33.0,METAR VTSG 0Z
-MYD  HKML,Malindi Airport,33.0,METAR HKML 0Z
-HTMG,Morogoro Airport,33.0,METAR HTMG 0Z
-NTY  FAPN,Pilanesberg International Airport,33.0,METAR FAPN 0Z
-AOR  WMKA,Sultan Abdul Halim Airport,33.0,METAR WMKA 0Z
-LGK  WMKL,Langkawi International Airport,33.0,METAR WMKL 0Z
-TMS  FPST,São Tomé International Airport,33.0,METAR FPST 0Z
-CPT  FACT,Cape Town International Airport,33.0,METAR FACT 0Z
-KIM  FAKM,Kimberley Airport,33.0,METAR FAKM 0Z
-LPT  VTCL,Lampang Airport,33.0,METAR VTCL 0Z
-PRH  VTCP,Phrae Airport,33.0,METAR VTCP 0Z
-PHS  VTPP,Phitsanulok Airport,33.0,METAR VTPP 0Z
-MAQ  VTPM,Mae Sot Airport,33.0,METAR VTPM 0Z
+LEA  YPLM,Learmonth Airport,35.0,METAR YPLM 1Z
+DPS  WADD,Denpasar I Gusti Ngurah Rai International Airport,34.0,METAR WADD 1Z
+AMQ  WAPP,Pattimura International Airport,34.0,METAR WAPP 1Z
+KTR  YPTN,Tindal Airport,34.0,METAR YPTN 1Z
+YAMB,RAAF Base Amberley,34.0,METAR YAMB 1Z
+POM  AYPY,Port Moresby Jacksons International Airport,34.0,METAR AYPY 1Z
+KTA  YPKA,Karratha Airport,34.0,METAR YPKA 1Z
+LOP  WADL,Lombok International Airport,33.0,METAR WADL 1Z
+GES  RPMR,General Santos International Airport,33.0,METAR RPMR 1Z
+DRW  YPDN,Darwin International Airport / RAAF Darwin,33.0,METAR YPDN 1Z
+GOV  YPGV,Gove Airport,33.0,METAR YPGV 1Z
+PHE  YPPD,Port Hedland International Airport,33.0,METAR YPPD 1Z
+BME  YBRM,Broome International Airport,33.0,METAR YBRM 1Z
+DJJ  WAJJ,Dortheys Hiyo Eluay International Airport,33.0,METAR WAJJ 1Z
+USM  VTSM,Samui Airport,33.0,METAR VTSM 1Z
+ZNE  YNWN,Newman Airport,33.0,METAR YNWN 1Z
+HID  YHID,Horn Island Airport,33.0,METAR YHID 1Z
+UTP  VTBU,U-Tapao International Airport,32.0,METAR VTBU 1Z
+PPP  YBPN,Proserpine Whitsunday Coast Airport,32.0,METAR YBPN 1Z
+SUB  WARR,Juanda International Airport,32.0,METAR WARR 1Z
+BTH  WIDD,Hang Nadim International Airport,32.0,METAR WIDD 1Z
+HLP  WIHH,Halim Perdanakusuma International Airport,32.0,METAR WIHH 1Z
+PPS  RPVP,Puerto Princesa International Airport / PAF Antonio Bautista Air Base,32.0,METAR RPVP 1Z
+APW  NSFA,Faleolo International Airport,32.0,METAR NSFA 1Z
+TRW  NGTA,Bonriki International Airport,32.0,METAR NGTA 1Z
+CNS  YBCS,Cairns International Airport,32.0,METAR YBCS 1Z
+TSV  YBTL,Townsville Airport / RAAF Base Townsville,32.0,METAR YBTL 1Z
+ZAM  RPMZ,Zamboanga International Airport,32.0,METAR RPMZ
+CGK  WIII,Soekarno-Hatta International Airport,32.0,METAR WIII 1Z
+BWX  WADY,Banyuwangi Airport,32.0,METAR WADY 1Z
+KOE  WATT,El Tari Airport,32.0,METAR WATT 1Z
+MKY  YBMK,Mackay Airport,31.0,METAR YBMK 1Z
+BPN  WALL,Sultan Aji Muhammad Sulaiman Sepinggan International Airport,31.0,METAR WALL 1Z
+PNZ  SBPL,Senador Nilo Coelho Airport,31.0,METAR SBPL 1Z
+BVB  SBBV,Atlas Brasil Cantanhede Airport,31.0,METAR SBBV 1Z
+MDC  WAMM,Sam Ratulangi Airport,31.0,METAR WAMM 1Z
+NOU  NWWW,La Tontouta International Airport,31.0,METAR NWWW 1Z
+QPG  WSAP,Paya Lebar Air Base,31.0,METAR WSAP 1Z
+DVO  RPMD,Francisco Bangoy International Airport,31.0,METAR RPMD 1Z
+HIR  AGGH,Honiara International Airport,31.0,SPECI AGGH 1Z
+DGT  RPVD,Sibulan Airport,31.0,METAR RPVD 1Z
+SMR  SKSM,Simón Bolívar International Airport,31.0,METAR SKSM 1Z
+JDO  SBJU,Orlando Bezerra de Menezes Airport,31.0,METAR SBJU 1Z
+FUN  NGFU,Funafuti International Airport,31.0,METAR NGFU 1Z
+SLH  NVSC,Sola Airport,31.0,METAR NVSC 1Z
