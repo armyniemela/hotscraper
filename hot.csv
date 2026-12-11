@@ -1,6 +1,6 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-ISA  YBMA,Mount Isa Airport,37.0,METAR YBMA 1Z
-ASP  YBAS,Alice Springs Airport,37.0,METAR YBAS 1Z
-KNX  YPKU,East Kimberley Regional (Kununurra) Airport,36.0,METAR YPKU 1Z
-AYQ  YAYE,Ayers Rock Connellan Airport,36.0,METAR YAYE 1Z
-DCN  YCIN,RAAF Base Curtin,35.0,METAR YCIN 1Z
+RND  KRND,Randolph Air Force Base,43.0,METAR KRND 1Z
+ISA  YBMA,Mount Isa Airport,40.0,METAR YBMA 1Z
+ASP  YBAS,Alice Springs Airport,40.0,METAR YBAS 1Z
+AYQ  YAYE,Ayers Rock Connellan Airport,39.0,METAR YAYE 1Z
+DCN  YCIN,RAAF Base Curtin,38.0,METAR YCIN 1Z
