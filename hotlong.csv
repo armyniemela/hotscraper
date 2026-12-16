@@ -1,46 +1,46 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-PKZ  VLPS,Pakse International Airport,37.0,METAR VLPS 1Z
-WJR  HKWJ,Wajir Airport,36.0,METAR HKWJ 1Z
-UTN  FAUP,Pierre Van Ryneveld Airport,36.0,METAR FAUP 1Z
-DCN  YCIN,RAAF Base Curtin,35.0,METAR YCIN 1Z
-SGN  VVTS,Tan Son Nhat International Airport,35.0,METAR VVTS 1Z
-ZVK  VLSK,Savannakhet Airport,35.0,METAR VLSK 1Z
-MQL  YMIA,Mildura Airport,35.0,METAR YMIA 1Z
-VOHB,,34.0,METAR VOHB 1Z
-IXM  VOMD,Madurai Airport,34.0,METAR VOMD 1Z
-TRZ  VOTR,Tiruchirappalli International Airport,34.0,METAR VOTR 1Z
-LEA  YPLM,Learmonth Airport,34.0,METAR YPLM 1Z
-KTR  YPTN,Tindal Airport,34.0,METAR YPTN 1Z
+AYQ  YAYE,Ayers Rock Connellan Airport,37.0,METAR YAYE 1Z
+SGN  VVTS,Tan Son Nhat International Airport,36.0,METAR VVTS 1Z
+TMW  YSTW,Tamworth Airport,36.0,METAR YSTW 1Z
+KTR  YPTN,Tindal Airport,36.0,METAR YPTN 1Z
+ADL  YPAD,Adelaide International Airport,36.0,METAR YPAD 1Z
+BME  YBRM,Broome International Airport,36.0,METAR YBRM 1Z
+LEA  YPLM,Learmonth Airport,36.0,METAR YPLM 1Z
+ISA  YBMA,Mount Isa Airport,35.0,METAR YBMA 1Z
+YAMB,RAAF Base Amberley,35.0,METAR YAMB 1Z
+CNS  YBCS,Cairns International Airport,34.0,METAR YBCS 1Z
+KBV  VTSG,Krabi Airport,34.0,METAR VTSG 1Z
+URT  VTSB,Surat Thani Airport,34.0,METAR VTSB 1Z
 NAK  VTUQ,Nakhon Ratchasima Airport,34.0,METAR VTUQ 1Z
-KKC  VTUK,Khon Kaen Airport,34.0,METAR VTUK 1Z
-SNO  VTUI,Sakon Nakhon Airport,34.0,METAR VTUI 1Z
-PHS  VTPP,Phitsanulok Airport,34.0,METAR VTPP 1Z
-THS  VTPO,Sukhothai Airport,34.0,METAR VTPO 1Z
-CNN  VOKN,Kannur International Airport,33.0,METAR VOKN 1Z
-VANM,,33.0,METAR VANM 1Z
-SSE  VASL,Solapur Airport,33.0,METAR VASL 1Z
-QPG  WSAP,Paya Lebar Air Base,33.0,METAR WSAP 1Z
-LAU  HKLU,Manda Airport,33.0,METAR HKLU 1Z
-DPS  WADD,Denpasar I Gusti Ngurah Rai International Airport,33.0,METAR WADD 1Z
-HLP  WIHH,Halim Perdanakusuma International Airport,33.0,METAR WIHH 1Z
-DLA  FKKD,Douala International Airport,33.0,METAR FKKD 1Z
-TMS  FPST,São Tomé International Airport,33.0,METAR FPST 1Z
-DZA  FMCZ,Dzaoudzi Pamandzi International Airport,33.0,METAR FMCZ
-ISA  YBMA,Mount Isa Airport,33.0,METAR YBMA 1Z
-ROI  VTUV,Roi Et Airport,33.0,METAR VTUV 1Z
+BWX  WADY,Banyuwangi Airport,34.0,METAR WADY 1Z
+BWN  WBSB,Brunei International Airport,34.0,METAR WBSB 1Z
+MYY  WBGR,Miri Airport,34.0,METAR WBGR 1Z
+FOS  YFRT,Forrest Airport,34.0,METAR YFRT 1Z
+TDX  VTBO,Trat Airport,34.0,METAR VTBO 1Z
+LOP  WADL,Lombok International Airport,34.0,METAR WADL 1Z
+BDJ  WAOO,Syamsudin Noor International Airport,34.0,METAR WAOO 1Z
+ROK  YBRK,Rockhampton Airport,34.0,METAR YBRK 1Z
+HLP  WIHH,Halim Perdanakusuma International Airport,34.0,METAR WIHH 1Z
+WBGY,,33.0,METAR WBGY 1Z
+UNN  VTSR,Ranong Airport,33.0,METAR VTSR 1Z
+CJM  VTSE,Chumphon Airport,33.0,METAR VTSE 1Z
+KOP  VTUW,Nakhon Phanom Airport,33.0,METAR VTUW 1Z
 UBP  VTUU,Ubon Ratchathani Airport,33.0,METAR VTUU 1Z
-BFV  VTUO,Buri Ram Airport,33.0,METAR VTUO 1Z
-MAQ  VTPM,Mae Sot Airport,33.0,METAR VTPM 1Z
-PHY  VTPB,Phetchabun Airport,33.0,METAR VTPB 1Z
-HHQ  VTPH,Hua Hin Airport,33.0,METAR VTPH 1Z
-KTA  YPKA,Karratha Airport,33.0,METAR YPKA 1Z
-VDTI,,33.0,METAR VDTI 1Z
+KKC  VTUK,Khon Kaen Airport,33.0,METAR VTUK 1Z
+SNO  VTUI,Sakon Nakhon Airport,33.0,METAR VTUI 1Z
+KOE  WATT,El Tari Airport,33.0,METAR WATT 1Z
+UTP  VTBU,U-Tapao International Airport,33.0,METAR VTBU 1Z
+HKT  VTSP,Phuket International Airport,33.0,METAR VTSP 1Z
+BKK  VTBS,Suvarnabhumi Airport,33.0,METAR VTBS 1Z
+DMK  VTBD,Don Mueang International Airport,33.0,METAR VTBD 1Z
+DJJ  WAJJ,Dortheys Hiyo Eluay International Airport,33.0,METAR WAJJ 1Z
+LGK  WMKL,Langkawi International Airport,33.0,METAR WMKL 1Z
+IPH  WMKI,Sultan Azlan Shah Airport,33.0,METAR WMKI 1Z
+BWH  WMKB,RMAF Butterworth Air Base,33.0,METAR WMKB 1Z
+AOR  WMKA,Sultan Abdul Halim Airport,33.0,METAR WMKA 1Z
+CBR  YSCB,Canberra Airport,33.0,METAR YSCB 1Z
+PHE  YPPD,Port Hedland International Airport,33.0,METAR YPPD 1Z
+WAHS,,33.0,METAR WAHS 1Z
+AMQ  WAPP,Pattimura International Airport,33.0,METAR WAPP 1Z
 SAI  VDSA,Siem Reap-Angkor International Airport,33.0,METAR VDSA 1Z
-KOS  VDSV,Sihanoukville International Airport,33.0,METAR VDSV 1Z
-RGN  VYYY,Yangon International Airport,33.0,METAR VYYY 1Z
-TKG  WILL,Radin Inten II International Airport,33.0,METAR WILL 1Z
-MBA  HKMO,Moi International Airport,32.0,METAR HKMO 1Z
-TCR  VOTK,Tuticorin Airport,32.0,METAR VOTK 1Z
-BOM  VABB,Chhatrapati Shivaji International Airport,32.0,METAR VABB 1Z
-CDP  VOCP,Kadapa Airport,32.0,METAR VOCP 1Z
-SXV  VOSM,Salem Airport,32.0,METAR VOSM 1Z
+SUB  WARR,Juanda International Airport,33.0,METAR WARR 1Z
