@@ -1,46 +1,46 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-YPEA,RAAF Base Pearce,36.0,METAR YPEA 1Z
-PER  YPPH,Perth International Airport,36.0,METAR YPPH 1Z
-DBO  YSDU,Dubbo City Regional Airport,36.0,METAR YSDU 1Z
-PHE  YPPD,Port Hedland International Airport,36.0,METAR YPPD 1Z
-ZNE  YNWN,Newman Airport,36.0,METAR YNWN 1Z
-JAD  YPJT,Perth Jandakot Airport,36.0,METAR YPJT 1Z
-ASP  YBAS,Alice Springs Airport,35.0,METAR YBAS 1Z
-KTR  YPTN,Tindal Airport,34.0,METAR YPTN 1Z
-KNX  YPKU,East Kimberley Regional (Kununurra) Airport,34.0,METAR YPKU 1Z
-SGN  VVTS,Tan Son Nhat International Airport,34.0,METAR VVTS 1Z
-KBV  VTSG,Krabi Airport,34.0,METAR VTSG 1Z
-BWX  WADY,Banyuwangi Airport,34.0,METAR WADY 1Z
-UMR  YPWR,Woomera Airfield,34.0,METAR YPWR 1Z
-FOS  YFRT,Forrest Airport,34.0,METAR YFRT 1Z
-EPR  YESP,Esperance Airport,34.0,METAR YESP 1Z
-DPS  WADD,Denpasar I Gusti Ngurah Rai International Airport,34.0,METAR WADD 1Z
-NOU  NWWW,La Tontouta International Airport,33.0,METAR NWWW 1Z
-TMW  YSTW,Tamworth Airport,33.0,METAR YSTW 1Z
-BME  YBRM,Broome International Airport,33.0,METAR YBRM 1Z
-URT  VTSB,Surat Thani Airport,33.0,METAR VTSB 1Z
-NAK  VTUQ,Nakhon Ratchasima Airport,33.0,METAR VTUQ 1Z
-WAHS,,33.0,METAR WAHS 1Z
-HID  YHID,Horn Island Airport,33.0,METAR YHID 1Z
-GOV  YPGV,Gove Airport,33.0,METAR YPGV 1Z
-PPP  YBPN,Proserpine Whitsunday Coast Airport,33.0,METAR YBPN 1Z
-KOS  VDSV,Sihanoukville International Airport,33.0,METAR VDSV 1Z
-SUB  WARR,Juanda International Airport,33.0,METAR WARR 1Z
-HLP  WIHH,Halim Perdanakusuma International Airport,33.0,METAR WIHH 1Z
-QPG  WSAP,Paya Lebar Air Base,33.0,METAR WSAP 1Z
-BKI  WBKK,Kota Kinabalu International Airport,33.0,METAR WBKK 1Z
-LGK  WMKL,Langkawi International Airport,33.0,METAR WMKL 1Z
-AOR  WMKA,Sultan Abdul Halim Airport,33.0,METAR WMKA 1Z
-TSV  YBTL,Townsville Airport / RAAF Base Townsville,32.0,METAR YBTL 1Z
-CNS  YBCS,Cairns International Airport,32.0,METAR YBCS 1Z
-SYX  ZJSY,Sanya Phoenix International Airport,32.0,METAR Z
-PPS  RPVP,Puerto Princesa International Airport / PAF Antonio Bautista Air Base,32.0,METAR RPVP 1Z
-GES  RPMR,General Santos International Airport,32.0,METAR RPMR 1Z
-SIN  WSSS,Singapore Changi Airport,32.0,METAR WSSS 1Z
-DVO  RPMD,Francisco Bangoy International Airport,32.0,METAR RPMD 1Z
-UPG  WAAA,Hasanuddin International Airport,32.0,METAR WAAA 1Z
-TST  VTST,Trang Airport,32.0,METAR VTST 1Z
-UNN  VTSR,Ranong Airport,32.0,METAR VTSR 1Z
-USM  VTSM,Samui Airport,32.0,METAR VTSM 1Z
-NST  VTSF,Nakhon Si Thammarat Airport,32.0,METAR VTSF 1Z
-CJM  VTSE,Chumphon Airport,32.0,METAR VTSE 1Z
+KLC  GOOK,Kaolack Airport,37.0,METAR GOOK 1Z
+PAV  SBUF,Paulo Afonso Airport,36.0,METAR SBUF 1Z
+TML  DGLE,Tamale Airport,36.0,METAR DGLE 1Z
+TKD  DGTK,Takoradi Airport,36.0,METAR DGTK 1Z
+GOOD,,36.0,METAR GOOD 1Z
+JDO  SBJU,Orlando Bezerra de Menezes Airport,36.0,METAR SBJU 1Z
+GAKD,,36.0,METAR GAKD 1Z
+GBE  FBSK,Sir Seretse Khama International Airport,36.0,METAR FBSK 1Z
+UTN  FAUP,Pierre Van Ryneveld Airport,36.0,METAR FAUP 1Z
+RHD  SANR,Termas de Río Hondo international Airport,36.0,METAR SANR 1Z
+SJS  SLJE,San José De Chiquitos Airport,36.0,METAR SLJE 1Z
+PDA  SKPD,Obando Cesar Gaviria Trujillo Airport,36.0,METAR SKPD 1Z
+VLM  SLVM,Teniente Coronel Rafael Pabón Airport,36.0,METAR SLVM 1Z
+TET  FQTT,Chingozi Airport,36.0,METAR FQTT 1Z
+KGG  GOTK,Kédougou Airport,35.0,METAR GOTK 1Z
+FMA  SARF,Formosa National Airport,35.0,METAR SARF 1Z
+VUP  SKVP,Alfonso López Pumarejo Airport,35.0,METAR SKVP 1Z
+BJO  SLBJ,Bermejo Airport,35.0,METAR SLBJ 1Z
+PCR  SKPC,German Olano Airport,35.0,METAR SKPC 1Z
+PAP  MTPP,Toussaint Louverture International Airport,35.0,METAR MTPP 1Z
+STM  SBSN,Santarém - Maestro Wilson Fonseca International Airport,35.0,METAR SBSN 1Z
+MHCH,,35.0,METAR MHCH 1Z
+ASU  SGAS,Aeropuerto Internacional Silvio Pettirossi,35.0,METAR SGAS 1Z
+GOGK,,35.0,METAR GOGK 1Z
+GOOG,Linguère Airport,35.0,METAR GOOG 1Z
+KMS  DGSI,Kumasi Airport,34.0,METAR DGSI 1Z
+LAP  MMLP,Manuel Márquez de León International Airport,34.0,METAR MMLP 1Z
+IMP  SBIZ,Prefeito Renato Moreira Airport,34.0,METAR SBIZ
+ITB  SBIH,Itaituba Airport,34.0,METAR SBIH 1Z
+MVF  SBMS,Dix-Sept Rosado Airport,34.0,METAR SBMS 1Z
+LEC  SBLE,Coronel Horácio de Mattos Airport,34.0,METAR SBLE 1Z
+QNS  SBCO,Canoas Air Force Base,34.0,METAR SBCO 1Z
+BJL  GBYD,Banjul International Airport,34.0,METAR GBYD 1Z
+MZI  GAMB,Mopti Ambodédjo International Airport,34.0,METAR GAMB 1Z
+BKO  GABS,Modibo Keita International Airport,34.0,METAR GABS 1Z
+XLS  GOSS,Saint Louis Airport,34.0,METAR GOSS 1Z
+NVA  SKNV,Benito Salas Airport,34.0,METAR SKNV 1Z
+TUC  SANT,Teniente Benjamin Matienzo Airport,34.0,METAR SANT 1Z
+DAV  MPDA,Enrique Malek International Airport,34.0,METAR MPDA 1Z
+EJA  SKEJ,Yariguíes Airport,34.0,METAR SKEJ 1Z
+SJE  SKSJ,Jorge E. Gonzalez Torres Airport,34.0,METAR SKSJ 1Z
+SECA,,34.0,METAR SECA 1Z
+TFF  SBTF,Tefé Airport,34.0,METAR SBTF 1Z
+JJD  SBJE,Comandante Ariston Pessoa Airport,34.0,METAR SBJE 1Z
+BVB  SBBV,Atlas Brasil Cantanhede Airport,34.0,METAR SBBV 1Z
