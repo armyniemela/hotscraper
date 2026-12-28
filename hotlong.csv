@@ -1,46 +1,46 @@
 Lyhenne,Lentoasema,"Lämpötila, C",Metadata
-MVF  SBMS,Dix-Sept Rosado Airport,36.0,METAR SBMS 2Z
-JDO  SBJU,Orlando Bezerra de Menezes Airport,36.0,METAR SBJU 2Z
-QPS  SBYS,Campo Fontenelle,36.0,METAR SBYS 2Z
-SJP  SBSR,Prof. Eribelto Manoel Reino State Airport,36.0,METAR SBSR 2Z
-MOC  SBMK,Mário Ribeiro Airport,36.0,METAR SBMK 2Z
-IPN  SBIP,Usiminas Airport,36.0,METAR SBIP 2Z
-BYK  DIBK,Bouaké Airport,36.0,METAR DIBK 2Z
-THE  SBTE,Senador Petrônio Portela Airport,35.0,METAR SBTE 2Z
-BVB  SBBV,Atlas Brasil Cantanhede Airport,35.0,METAR SBBV 2Z
-TML  DGLE,Tamale Airport,35.0,METAR DGLE 2Z
-LEC  SBLE,Coronel Horácio de Mattos Airport,35.0,METAR SBLE 2Z
-SNZ  SBSC,Santa Cruz Air Force Base,35.0,METAR SBSC 2Z
-RRJ  SBJR,Jacarepaguá - Roberto Marinho Airport,35.0,METAR SBJR 2Z
-PPB  SBDN,Presidente Prudente Airport,35.0,METAR SBDN 2Z
-BPG  SBBW,Barra do Garças Airport,35.0,METAR SBBW 2Z
-ASK  DIYO,Yamoussoukro Airport,35.0,METAR DIYO 2Z
-PCR  SKPC,German Olano Airport,35.0,METAR SKPC 2Z
-GIG  SBGL,Rio Galeão – Tom Jobim International Airport,35.0,METAR SBGL 2Z
-TET  FQTT,Chingozi Airport,35.0,METAR FQTT 2Z
-STM  SBSN,Santarém - Maestro Wilson Fonseca International Airport,34.0,METAR SBSN 2Z
-LDB  SBLO,Governor José Richa Airport,34.0,METAR SBLO 2Z
-MCP  SBMQ,Macapá - Alberto Alcolumbre International Airport,34.0,METAR SBMQ 2Z
-PAP  MTPP,Toussaint Louverture International Airport,34.0,METAR MTPP 2Z
-CNF  SBCF,Tancredo Neves International Airport,34.0,METAR SBCF 2Z
-GOGK,,34.0,METAR GOGK 2Z
-ATM  SBHT,Altamira Interstate Airport,34.0,METAR SBHT 2Z
-UBA  SBUR,Mário de Almeida Franco Airport,34.0,METAR SBUR 2Z
-SBBU,Bauru Airport,34.0,METAR SBBU 2Z
-PLU  SBBH,Pampulha - Carlos Drummond de Andrade Airport,34.0,METAR SBBH 2Z
-CFB  SBCB,Cabo Frio Airport,34.0,METAR SBCB 2Z
-KGG  GOTK,Kédougou Airport,34.0,METAR GOTK 2Z
-GBE  FBSK,Sir Seretse Khama International Airport,34.0,METAR FBSK 2Z
-RBQ  SLRQ,Rurrenabaque Airport,34.0,METAR SLRQ 2Z
-PDA  SKPD,Obando Cesar Gaviria Trujillo Airport,34.0,METAR SKPD 2Z
-MHCH,,34.0,METAR MHCH 2Z
-GYN  SBGO,Santa Genoveva Airport,34.0,METAR SBGO 2Z
-HUX  MMBT,Bahías de Huatulco International Airport,33.0,METAR MMBT 2Z
-MSSM,El Papalon Airport,33.0,METAR MSSM 2Z
-VIX  SBVT,Eurico de Aguiar Salles Airport,33.0,METAR SBVT 2Z
-LOK  HKLO,Lodwar Airport,33.0,METAR HKLO 2Z
-WJR  HKWJ,Wajir Airport,33.0,METAR HKWJ 2Z
-AGT  SGES,Aeropuerto Internacional Guaraní,33.0,METAR SGES 2Z
-KMS  DGSI,Kumasi Airport,33.0,METAR DGSI 2Z
-IMP  SBIZ,Prefeito Renato Moreira Airport,33.0,METAR SBIZ
-CPV  SBKG,Presidente João Suassuna Airport,33.0,METAR SBKG 2Z
+ASP  YBAS,Alice Springs Airport,39.0,METAR YBAS 2Z
+KNX  YPKU,East Kimberley Regional (Kununurra) Airport,39.0,METAR YPKU 2Z
+LEA  YPLM,Learmonth Airport,38.0,METAR YPLM 2Z
+DCN  YCIN,RAAF Base Curtin,38.0,METAR YCIN 2Z
+KTR  YPTN,Tindal Airport,37.0,METAR YPTN 2Z
+KTA  YPKA,Karratha Airport,36.0,METAR YPKA 2Z
+PHE  YPPD,Port Hedland International Airport,36.0,METAR YPPD 2Z
+DBO  YSDU,Dubbo City Regional Airport,36.0,METAR YSDU 2Z
+TMW  YSTW,Tamworth Airport,36.0,METAR YSTW 2Z
+NOU  NWWW,La Tontouta International Airport,35.0,METAR NWWW 2Z
+MEL  YMML,Melbourne Airport,35.0,METAR YMML 2Z
+GES  RPMR,General Santos International Airport,34.0,METAR RPMR 2Z
+BME  YBRM,Broome International Airport,34.0,METAR YBRM 2Z
+GOV  YPGV,Gove Airport,34.0,METAR YPGV 2Z
+YAMB,RAAF Base Amberley,34.0,METAR YAMB 2Z
+LAO  RPLI,Laoag International Airport,33.0,METAR RPLI 2Z
+WTB  YBWW,Toowoomba Wellcamp Airport,33.0,METAR YBWW 2Z
+AMQ  WAPP,Pattimura International Airport,33.0,METAR WAPP 2Z
+TKG  WILL,Radin Inten II International Airport,33.0,METAR WILL 2Z
+ROK  YBRK,Rockhampton Airport,33.0,METAR YBRK 2Z
+XRH  YSRI,RAAF Base Richmond,33.0,METAR YSRI 2Z
+AVV  YMAV,Avalon Airport,33.0,METAR YMAV 2Z
+DRW  YPDN,Darwin International Airport / RAAF Darwin,33.0,SPECI YPDN 2Z
+TWU  WBKW,Tawau Airport,32.0,METAR WBKW 2Z
+HLP  WIHH,Halim Perdanakusuma International Airport,32.0,METAR WIHH 2Z
+PPP  YBPN,Proserpine Whitsunday Coast Airport,32.0,METAR YBPN 2Z
+FOS  YFRT,Forrest Airport,32.0,METAR YFRT 2Z
+HID  YHID,Horn Island Airport,32.0,METAR YHID 2Z
+KOE  WATT,El Tari Airport,32.0,METAR WATT 2Z
+BNE  YBBN,Brisbane International Airport,32.0,METAR YBBN 2Z
+TSV  YBTL,Townsville Airport / RAAF Base Townsville,32.0,METAR YBTL 2Z
+TRW  NGTA,Bonriki International Airport,31.0,METAR NGTA 2Z
+WBGY,,31.0,METAR WBGY 2Z
+TGG  WMKN,Sultan Mahmud Airport,31.0,METAR WMKN 2Z
+IPH  WMKI,Sultan Azlan Shah Airport,31.0,METAR WMKI 2Z
+BWH  WMKB,RMAF Butterworth Air Base,31.0,METAR WMKB 2Z
+AOR  WMKA,Sultan Abdul Halim Airport,31.0,METAR WMKA 2Z
+DVO  RPMD,Francisco Bangoy International Airport,31.0,METAR RPMD 2Z
+PPS  RPVP,Puerto Princesa International Airport / PAF Antonio Bautista Air Base,31.0,METAR RPVP 2Z
+LGK  WMKL,Langkawi International Airport,31.0,METAR WMKL 2Z
+LBU  WBKL,Labuan Airport,31.0,METAR WBKL 2Z
+SBW  WBGS,Sibu Airport,31.0,METAR WBGS 2Z
+BTU  WBGB,Bintulu Airport,31.0,METAR WBGB 2Z
+ZAM  RPMZ,Zamboanga International Airport,31.0,METAR RPMZ
+DGT  RPVD,Sibulan Airport,31.0,METAR RPVD 2Z
